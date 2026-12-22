@@ -1,44 +1,41 @@
 <div align="center">
 
-# Enkido
+# Carbonum
 
-**AI Product Builder · Android Apps · Autonomous Agents & Applied LLMs**
+**Standalone Zero-Termux Android AI Agent Workspace**
 
-*Shipping fast, practical, privacy-first software — from native Android apps to real-time speech AI and local model optimization.*
+*An autonomous, mobile-first engineering & AI workspace — unifying multi-agent ACP orchestration, a shared MCP ecosystem, a live interactive browser, and native Android device intelligence.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Enkido-060A0D?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/sjadalarshd-gif)
-[![Public Projects](https://img.shields.io/badge/Shipped_Products-14+-00B8D4?style=for-the-badge&labelColor=060A0D)](https://github.com/sjadalarshd-gif?tab=repositories)
+![Status](https://img.shields.io/badge/Carbonum-v3.2.0_Closed_Beta-00B8D4?style=for-the-badge&labelColor=0B0F14)
+![Platform](https://img.shields.io/badge/Platform-Android_arm64--v8a-22D3EE?style=for-the-badge&labelColor=0B0F14)
+![Runtime](https://img.shields.io/badge/Zero--Termux-Embedded_Node.js-38BDF8?style=for-the-badge&labelColor=0B0F14)
 
 </div>
 
 ---
 
-### 📱 Flagship Android Applications *(Ready-to-Install APKs)*
+### Core Architecture
 
-| Application | What It Does | Latest Release |
-| :--- | :--- | :---: |
-| **[ترجمان فارسی (Tarjoman Farsi)](https://github.com/sjadalarshd-gif/tarjoman-farsi)** | Real-time Arabic ⇄ Colloquial Iranian Persian translator with **Deepgram Nova-3**, **Whisper v3**, floating audio/screen overlay, image & PDF/DOCX translation, multi-key API rotation, and interactive 3D Persian flashcards. | [![v4.1.0](https://img.shields.io/badge/APK-v4.1.0-00B8D4?style=flat-square)](https://github.com/sjadalarshd-gif/tarjoman-farsi/releases/latest) |
-| **[برق VPN (BarqVPN)](https://github.com/sjadalarshd-gif/barq-vpn)** | Modern, high-speed Android VPN client powered by the **sing-box** core (`arm64-v8a`). | [![v1.2.0](https://img.shields.io/badge/APK-v1.2.0-00B8D4?style=flat-square)](https://github.com/sjadalarshd-gif/barq-vpn/releases/latest) |
-| **[DocForge Pro](https://github.com/sjadalarshd-gif/docforge-pro)** | Full document & PDF studio (Android app + React/TypeScript/Vite web suite). | [![v2.0.1](https://img.shields.io/badge/APK-v2.0.1-00B8D4?style=flat-square)](https://github.com/sjadalarshd-gif/docforge-pro/releases/latest) |
-| **[MidnightDocs](https://github.com/sjadalarshd-gif/midnightdocs)** | Eye-friendly dark-mode PDF & document reader, editor, and converter for Android. | [![v1.0.0](https://img.shields.io/badge/APK-v1.0.0-00B8D4?style=flat-square)](https://github.com/sjadalarshd-gif/midnightdocs/releases/latest) |
-| **[ScanZero](https://github.com/sjadalarshd-gif/scanzero)** | Zero-ad, ultra-lightweight smart document scanner with custom vision enhancement (`DocVisionEngine`). | [![v1.1.0](https://img.shields.io/badge/APK-v1.1.0-00B8D4?style=flat-square)](https://github.com/sjadalarshd-gif/scanzero/releases/latest) |
-| **[NetPulse Pro](https://github.com/sjadalarshd-gif/netpulse-pro)** | Real-time internet speed tester, live network monitor, and local performance history tracker. | [![v1.0.0](https://img.shields.io/badge/APK-v1.0.0-00B8D4?style=flat-square)](https://github.com/sjadalarshd-gif/netpulse-pro/releases/latest) |
-| **[NovaCalc Scientific](https://github.com/sjadalarshd-gif/novacalc-scientific)** | Fast, clean scientific calculator for Android built with a distraction-free modern UI. | [![v1.0.0](https://img.shields.io/badge/APK-v1.0.0-00B8D4?style=flat-square)](https://github.com/sjadalarshd-gif/novacalc-scientific/releases/latest) |
+| Layer | Capabilities |
+| :--- | :--- |
+| **Standalone Zero-Termux Runtime** | Self-contained embedded Node.js runtime packaged directly inside Android, paired with an **AES-256-GCM BYOK (Bring Your Own Key) Vault** for zero-compromise local secret storage. |
+| **Multi-Agent ACP Hub** | Unified Agent Client Protocol hub connecting **Carbonum AI**, **OpenCode**, **Goose**, **Gemini CLI**, **Antigravity**, and fully offline local **GGUF** models powered by `llama-server`. |
+| **Shared MCP Ecosystem** | First-class Model Context Protocol integration allowing every agent to securely discover, verify, and share tools, skills, and context across sessions. |
+| **Live Interactive Browser** | Dual-engine **Live Cloud Browser** & **NativeWebViewBrowser** with real-time DOM inspection, interactive user takeover, and console/network diagnostics. |
+| **Android Phone Bridge** | Native on-device bridge exposing real-time phone status, notifications, UI hierarchy reading, and screen capture directly to authorized agents. |
 
 ---
 
-### 🌐 AI Platforms, Web Tools & Research
+### Engineering Principles
 
-- **[SkillTrust](https://github.com/sjadalarshd-gif/skilltrust)** — Security-audited global registry of 26,000+ AI agent skills (`SKILL.md`), MCP servers & plugins with zero-LLM scanning and SHA-256 pinning.
-- **[AGY-Web](https://github.com/sjadalarshd-gif/agy-web)** — Mobile-first web UI & Kotlin Android interface unifying ACP coding agents (Antigravity, OpenCode, Gemini CLI, Claude Code, Codex, Qwen).
-- **[نبض الصرف (Sarraf Pulse)](https://github.com/sjadalarshd-gif/sarraf-pulse)** — Live 24/7 tracker for Iranian Toman & Iraqi Dinar parallel/official exchange rates.
-- **[Farsi Level 1](https://github.com/sjadalarshd-gif/farsi-level-1)** — Interactive web platform teaching Persian Level 1 for Arabic speakers.
-- **[Viral Doodle Reel](https://github.com/sjadalarshd-gif/viral-doodle-reel)** — End-to-end reusable Antigravity skill for producing minimalist doodle explainer Reels with native voiceover & millisecond karaoke sync.
-- **[NeuroWorkspace UI/UX](https://github.com/sjadalarshd-gif/neuroworkspace-uiux)** — Experimental neural UI/UX layout generator & renderer + Iraqi Arabic dialogue learner.
-- **[Qwen Weight Lab](https://github.com/sjadalarshd-gif/qwen-weight-lab)** — Weight engineering, CPU optimization & GSM8K math reasoning benchmarks for `Qwen2.5-0.5B-Instruct`.
+- **Zero-Termux, Zero-Friction:** Full developer & AI agent workflows running natively on Android without external terminal setups.
+- **Privacy-First by Design:** Local-first execution, encrypted AES-256-GCM BYOK credentials, and offline GGUF inference support.
+- **Interoperable & Open Protocols:** Built around **ACP** (Agent Client Protocol) and **MCP** (Model Context Protocol) rather than closed silos.
 
 ---
 
-### 🛠 Core Stack
+<div align="center">
 
-`Android (Java / Kotlin)` · `Python` · `TypeScript / React / Vite` · `Speech AI (Deepgram Nova-3 / Whisper / Gemini)` · `PyTorch & Local LLMs (llama.cpp)` · `Autonomous Agent Systems`
+<sub>**Carbonum** · `v3.2.0` Closed Beta · Mobile-First Autonomous AI Workspace</sub>
+
+</div>
